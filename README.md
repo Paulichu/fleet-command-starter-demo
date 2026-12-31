@@ -66,3 +66,8 @@ Redis is optional — the queue long-polls without it.
 All rights reserved. This public material is for evaluation only.
 The full Fleet Command Starter is licensed commercially
 (1 project / 1 developer). See [LICENSE](LICENSE).
+
+
+## Repository scope and evaluation status
+
+This public repository is a documentation/demo layer, not the complete commercial backend. The README describes the intended full-product architecture; it does not mean that the private TypeScript implementation, a hosted production service, live TON payouts, or real referral balances are included here. The walkthrough and seed data are explicitly demo-only. Treat any production deployment, wallet operation, payout, security review, and commercial transfer as separate work requiring independent verification.
